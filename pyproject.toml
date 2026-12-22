@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Role-based access control that fails closed and explains itself — segment-aware permissions, because prefix matching grants what it should refuse."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Apache-2.0" }
+license = { text = "LicenseRef-MITNC-1.0" }
 # No dependencies. An authorization decision that needs a service to answer is
 # one that fails open the moment the service is unreachable.
 dependencies = []
