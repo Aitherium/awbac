@@ -17,8 +17,6 @@ Gate one endpoint and read the explanation it gives for a denial.
 ## Composes with
 
 - [awdit](https://aitherium.github.io/awdit/) — An append-only audit trail whose gaps are DETECTABLE.
-- [awscope](https://aitherium.github.io/awscope/) — One scope graph for work and home, where crossing between them takes consent.
-- [awgov](https://aitherium.github.io/awgov/) — One policy decision for every agent tool call -- allow, deny with the lane to use, or needs-owner.
 
 ## Where it lives
 
